@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="3D Particle Image Viewer using Three.js">
+  <title>3D Particle Image</title>
+</head>
+
+<body>
+  <div id="app"></div>
+  <video id="input-video" playsinline></video>
+  <div id="start-overlay">Click to Experience</div>
+
+  <div id="controls-panel">
+    <h3>Particle Control</h3>
+    <div class="control-group">
+      <label>Stop 1 (Bottom)</label>
+      <input type="color" class="gradient-picker" data-index="0" value="#4B00FF">
+    </div>
+    <div class="control-group">
+      <label>Stop 2</label>
+      <input type="color" class="gradient-picker" data-index="1" value="#3040ff">
+    </div>
+    <div class="control-group">
+      <label>Stop 3 (Mid)</label>
+      <input type="color" class="gradient-picker" data-index="2" value="#0080ff">
+    </div>
+    <div class="control-group">
+      <label>Stop 4</label>
+      <input type="color" class="gradient-picker" data-index="3" value="#00A0ff">
+    </div>
+    <div class="control-group">
+      <label>Stop 5 (Top)</label>
+      <input type="color" class="gradient-picker" data-index="4" value="#00BFFF">
+    </div>
+    <div class="status-indicator" id="hand-status">Waiting for hands...</div>
+  </div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+
+</html>
